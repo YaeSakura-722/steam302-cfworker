@@ -16,7 +16,7 @@ routes = [
 # 本地 wrangler deploy 前请先创建并把 id 填进来：
 #   wrangler kv namespace create KV
 kv_namespaces = [
-  { binding = "KV", id = "c7756ac77889412ab8951a0669837772" },
+  { binding = "KV", id = "41af5e1f585d42a7ae8f26d82edd5800" },
 ]
 
 [triggers]
